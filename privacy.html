@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Vaultwarden Backup</title>
+</head>
+<body>
+  <main>
+    <h1>Vaultwarden Backup Privacy Policy</h1>
+    <p>Vaultwarden Backup is a personal tool for backing up the operator's
+      own Vaultwarden instance to their Google Drive account.</p>
+
+    <h2>Google Drive access</h2>
+    <p>The tool uses the <code>drive.file</code> permission to create and manage
+      its backup files. It reads file metadata, such as names and identifiers,
+      to locate backups and restore them.</p>
+
+    <h2>Storage and transfer</h2>
+    <p>Restic encrypts the Vaultwarden database copy and related files on the
+      operator's Raspberry Pi before rclone uploads them to Google Drive.
+      The tool transfers data between the Pi and the operator's Drive to
+      create, manage, and restore backups. OAuth tokens are stored on the Pi
+      and used to authenticate requests to Google Drive.</p>
+
+    <h2>Retention and control</h2>
+    <p>After successful backup and cleanup, the repository keeps up to seven
+      recent snapshots. The operator can delete the backup repository from
+      Google Drive and revoke the tool's access in their Google Account.</p>
+
+    <h2>Google API data use</h2>
+    <p>The tool's use and transfer of information received from Google APIs
+      follows the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">
+        Google API Services User Data Policy</a>, including its Limited Use
+      requirements.</p>
+
+    <p>For privacy questions, use the support email listed on the Google
+      consent screen.</p>
+    <p><a href="index.html">Back to home</a></p>
+  </main>
+</body>
+</html>
